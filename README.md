@@ -8,6 +8,6 @@ A reusable text-reviewer skill and an extendable catalog of AI-writing tells, wi
 
 ## Use
 
-Place this `ai-tells` directory in your agent's configured skills location and reload the agent. The repository is private; access depends on the agent's GitHub permissions.
+Place this `ai-tells` directory in your agent's configured skills location and reload the agent. Installation and discovery depend on the agent.
 
 Tells are cues for editorial review, not proof of authorship. Human writers use many of the same patterns; context, genre, prompt, and model matter.
